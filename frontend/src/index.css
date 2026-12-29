@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "./styles/home.css";
+
+@theme {
+  --color-navy: #082B3A;
+  --color-navy-deep: #061f2b;
+  --color-sunset: #FF8C00;
+  --color-sunset-soft: #FFA94D;
+  --color-cream: #F8F5EE;
+  --color-forest: #174C50;
+  --color-ink: #1c2b33;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Outfit", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-sunset);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-sunset);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
