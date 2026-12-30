@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight, CalendarDays, Heart, Users } from 'lucide-react';
-import { inr } from '../../data/packages.js';
+import { assetUrl, inr } from '../../data/packages.js';
 
 export default function PackageCard({ pkg, index = 0 }) {
   const [favourite, setFavourite] = useState(false);
@@ -17,7 +17,7 @@ export default function PackageCard({ pkg, index = 0 }) {
     >
       <div className="relative aspect-[4/3] overflow-hidden">
         <img
-          src={pkg.image}
+          src={assetUrl(pkg.image)}
           alt={`${pkg.title} — ${pkg.destination}`}
           loading="lazy"
           className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"

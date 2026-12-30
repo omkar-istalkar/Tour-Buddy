@@ -1,3 +1,6 @@
+// Prefix asset paths with the Vite base so they work under GitHub Pages (/Tour-Buddy/)
+export const assetUrl = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 export const packages = [
   {
     id: 'kashmir-escape',

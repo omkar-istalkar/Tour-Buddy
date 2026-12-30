@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Mail, MapPin, Phone } from 'lucide-react';
-import { packages } from '../../data/packages.js';
+import { assetUrl, packages } from '../../data/packages.js';
 
 const quickLinks = [
   { label: 'Home', to: '/' },
@@ -22,7 +22,7 @@ export default function Footer() {
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 py-16 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
           <Link to="/" className="flex items-center gap-2.5">
-            <img src="/images/logo.png" alt="TourBuddy logo" className="h-10 w-auto" />
+            <img src={assetUrl('/images/logo.png')} alt="TourBuddy logo" className="h-10 w-auto" />
             <span className="font-serif text-2xl font-bold">
               Tour<span className="text-sunset-soft italic">Buddy</span>
             </span>

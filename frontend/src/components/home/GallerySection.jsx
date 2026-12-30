@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Images, X } from 'lucide-react';
-import { galleryDestinations } from '../../data/packages.js';
+import { assetUrl, galleryDestinations } from '../../data/packages.js';
 
 export default function GallerySection() {
   const [active, setActive] = useState(null);
@@ -52,7 +52,7 @@ export default function GallerySection() {
               aria-label={`Preview ${dest.name} photo`}
             >
               <img
-                src={dest.image}
+                src={assetUrl(dest.image)}
                 alt={`${dest.name} travel destination`}
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
@@ -86,7 +86,7 @@ export default function GallerySection() {
             onClick={(e) => e.stopPropagation()}
           >
             <img
-              src={current.image}
+              src={assetUrl(current.image)}
               alt={`${current.name} travel destination`}
               className="mx-auto max-h-[75vh] w-auto rounded-2xl object-contain shadow-2xl"
             />

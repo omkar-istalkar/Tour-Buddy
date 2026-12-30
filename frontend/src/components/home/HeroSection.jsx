@@ -9,6 +9,7 @@ import {
   useTransform,
 } from 'framer-motion';
 import { ArrowRight, BedDouble, Compass, Headset, Map, ShieldCheck } from 'lucide-react';
+import { assetUrl } from '../../data/packages.js';
 
 const features = [
   { icon: Map, label: 'Curated Packages' },
@@ -108,7 +109,7 @@ export default function HeroSection() {
       {/* ===== cinematic photographic background ===== */}
       <motion.div className="absolute inset-0" style={{ y: bgY, x: bgX }} aria-hidden>
         <motion.img
-          src="/images/hero/hero-main.jpg"
+          src={assetUrl('/images/hero/hero-main.jpg')}
           alt=""
           className="absolute inset-0 h-full w-full object-cover"
           style={{ y: bgMouseY }}
@@ -136,7 +137,7 @@ export default function HeroSection() {
 
       {/* passenger aircraft following the path */}
       <motion.img
-        src="/images/decorative/plane.png"
+        src={assetUrl('/images/decorative/plane.png')}
         alt=""
         aria-hidden
         className="pointer-events-none absolute left-0 top-0 z-10 w-20 md:w-36 lg:w-44"

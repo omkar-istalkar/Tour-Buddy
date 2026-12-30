@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
+import { assetUrl } from '../../data/packages.js';
 
 const links = [
   { label: 'Home', to: '/', hash: '' },
@@ -66,7 +67,7 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 lg:px-8" aria-label="Main navigation">
         <Link to="/" className="flex items-center gap-2.5" onClick={() => go('/', '')}>
-          <img src="/images/logo.png" alt="TourBuddy logo" className="h-10 w-auto" />
+          <img src={assetUrl('/images/logo.png')} alt="TourBuddy logo" className="h-10 w-auto" />
           <span className="font-serif text-2xl font-bold tracking-tight text-white">
             Tour<span className="text-sunset-soft italic">Buddy</span>
           </span>

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
+import { assetUrl } from '../../data/packages.js';
 
 export default function AboutSection() {
   return (
@@ -19,7 +20,7 @@ export default function AboutSection() {
         >
           <div className="relative overflow-hidden rounded-[2rem] shadow-2xl shadow-navy-deep/60 ring-1 ring-white/10">
             <img
-              src="/images/about/about-bus.jpg"
+              src={assetUrl('/images/about/about-bus.jpg')}
               alt="Tour bus travelling through a winding mountain road at sunset"
               loading="lazy"
               className="aspect-[4/3] w-full object-cover"
