@@ -140,9 +140,18 @@ export default function HeroSection() {
         src={assetUrl('/images/decorative/plane.png')}
         alt=""
         aria-hidden
-        className="pointer-events-none absolute left-0 top-0 z-10 w-20 md:w-36 lg:w-44"
+        className="pointer-events-none absolute left-0 top-0 z-10 w-20 drop-shadow-[0_1px_4px_rgba(6,31,43,0.45)] md:w-36 lg:w-44"
         style={{ x: '-50%', y: '-50%' }}
-        initial={false}
+        initial={
+          reduce
+            ? false
+            : {
+                left: flight.left[0],
+                top: flight.top[0],
+                rotate: flight.rotate[0],
+                opacity: 0,
+              }
+        }
         animate={
           reduce
             ? { left: '72%', top: '12%', opacity: 0.9 }
