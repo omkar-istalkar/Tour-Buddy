@@ -1,7 +1,8 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Home from './pages/Home.jsx';
 import Login from './pages/Login.jsx';
-import { PackageDetails, Packages, Signup } from './pages/Placeholders.jsx';
+import Signup from './pages/Signup.jsx';
+import { PackageDetails, Packages } from './pages/Placeholders.jsx';
 
 function App() {
   return (
