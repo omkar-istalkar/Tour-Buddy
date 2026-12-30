@@ -38,3 +38,5 @@ lerna-debug.log*
 # OS
 Thumbs.db
 frontend/dist
+
+design-references/
