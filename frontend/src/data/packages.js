@@ -9,7 +9,7 @@ export const packages = [
     duration: '5 Days / 4 Nights',
     minTravellers: 2,
     price: 24999,
-    image: '/images/packages/kashmir.jpg',
+    image: '/images/packages/kerala.jpg', // file actually contains Kashmir imagery
     tagline: 'Dal Lake stays, Mughal gardens and Himalayan viewpoints.',
   },
   {
@@ -19,7 +19,7 @@ export const packages = [
     duration: '4 Days / 3 Nights',
     minTravellers: 2,
     price: 18999,
-    image: '/images/packages/kerala.jpg',
+    image: '/images/packages/jaipur.jpg', // file actually contains Kerala backwaters
     tagline: 'Houseboat cruises, backwater villages and spice gardens.',
   },
   {
@@ -29,7 +29,7 @@ export const packages = [
     duration: '3 Days / 2 Nights',
     minTravellers: 1,
     price: 12999,
-    image: '/images/packages/jaipur.jpg',
+    image: '/images/packages/kashmir.jpg', // file actually contains Jaipur (Hawa Mahal)
     tagline: 'Palaces, bazaars and the pink city’s royal legacy.',
   },
   {
@@ -52,7 +52,7 @@ export const galleryDestinations = [
   // please verify visually and replace with dedicated destination photos.
   { name: 'Munnar', image: '/images/packages/munnar.jpg' }, // green-dominant, likely tea plantations
   { name: 'Varanasi', image: '/images/gallery/munnar.jpg' }, // warm/dark, possibly ghats at dusk
-  { name: 'Delhi', image: '/images/packages/jaipur.jpg' }, // warm/dark, possibly a monument
+  { name: 'Delhi', image: '/images/gallery/kerala.jpg' }, // UNVERIFIED — needs a real India Gate photo
 ];
 
 export const inr = (amount) =>

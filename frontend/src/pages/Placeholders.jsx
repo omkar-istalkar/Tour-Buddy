@@ -38,10 +38,6 @@ export function PackageDetails() {
   return <Placeholder title="Package Details">Detailed itinerary, inclusions and booking for this package will live here.</Placeholder>;
 }
 
-export function Login() {
-  return <Placeholder title="Login">Sign in to access your bookings and saved trips. Authentication is not implemented yet.</Placeholder>;
-}
-
 export function Signup() {
   return <Placeholder title="Create Account">Join TourBuddy to book trips and manage your journeys. Registration is not implemented yet.</Placeholder>;
 }

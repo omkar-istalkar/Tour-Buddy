@@ -18,6 +18,9 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
+  // Auth pages get a solid navbar from first render; home keeps the
+  // transparent-over-hero → solid-on-scroll behaviour.
+  const isHome = location.pathname === '/';
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -55,7 +58,7 @@ export default function Navbar() {
     else navigate(to);
   };
 
-  const solid = scrolled || open;
+  const solid = scrolled || open || !isHome;
 
   return (
     <header

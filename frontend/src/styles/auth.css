@@ -1,0 +1,152 @@
+/* ===== Auth pages: vintage travel postcard aesthetic ===== */
+
+/* vintage map panel — the map photo is applied inline via assetUrl() so the
+   Vite base path is respected on GitHub Pages */
+.auth-map-bg {
+  background-color: #f8f5ee;
+}
+
+/* explicit two-column auth card */
+.auth-card {
+  display: grid;
+  grid-template-columns: minmax(0, 52fr) minmax(0, 48fr);
+  align-items: stretch;
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  border-radius: 30px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(8, 43, 58, 0.1);
+  box-shadow: 0 2px 6px rgba(8, 43, 58, 0.06), 0 30px 70px -30px rgba(8, 43, 58, 0.35);
+}
+
+.auth-visual {
+  grid-column: 1;
+  grid-row: 1;
+  position: relative;
+  min-width: 0;
+  min-height: 540px;
+}
+
+.auth-form-panel {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 3.25rem;
+  background: #fbf8f1;
+}
+
+.auth-divider {
+  position: absolute;
+  left: 0;
+  top: 7%;
+  bottom: 7%;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(8, 43, 58, 0.22) 15%, rgba(8, 43, 58, 0.22) 85%, transparent);
+}
+
+@media (max-width: 1023px) {
+  .auth-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-visual {
+    display: none;
+  }
+
+  .auth-form-panel {
+    grid-column: 1;
+    grid-row: 1;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .auth-divider {
+    display: none;
+  }
+}
+
+/* polaroid frame */
+.polaroid {
+  background: #fffdf8;
+  border: 1px solid rgba(8, 43, 58, 0.08);
+  box-shadow:
+    0 1px 2px rgba(8, 43, 58, 0.08),
+    0 12px 32px -8px rgba(8, 43, 58, 0.28);
+  padding: 10px 10px 36px;
+}
+
+.polaroid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.handwritten {
+  font-family: var(--font-hand);
+  color: #174c50;
+}
+
+/* vintage golden compass needle sway */
+.compass-needle {
+  transform-origin: 50% 50%;
+  animation: needle-sway 6s ease-in-out infinite;
+}
+
+@keyframes needle-sway {
+  0%, 100% { transform: rotate(-14deg); }
+  50% { transform: rotate(14deg); }
+}
+
+/* dashed flight path inside the illustration */
+.auth-flight-dash {
+  fill: none;
+  stroke: rgba(23, 76, 80, 0.55);
+  stroke-width: 1.4;
+  stroke-dasharray: 5 7;
+  animation: dash-march 4.5s linear infinite;
+}
+
+@keyframes dash-march {
+  to { stroke-dashoffset: -24; }
+}
+
+/* form fields */
+.auth-input {
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.auth-input:focus {
+  border-color: #174c50;
+  box-shadow: 0 0 0 3px rgba(23, 76, 80, 0.15);
+  outline: none;
+}
+
+.auth-input.is-invalid {
+  border-color: #dc2626;
+}
+
+.auth-input.is-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+
+/* orange decorative underline */
+.auth-underline {
+  height: 3px;
+  width: 56px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff8c00, #ffa94d);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .compass-needle,
+  .auth-flight-dash {
+    animation: none;
+  }
+}
